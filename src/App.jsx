@@ -104,7 +104,7 @@ function App() {
       "https://github.com/raguramkc-26/Government-Majority-Calculator-Back-End-",
 
     live:
-      "https://government-majority-calculator.vercel.app/login",
+      "https://government-majority-calculator.vercel.app/",
   },
 ];
   useEffect(() => {
